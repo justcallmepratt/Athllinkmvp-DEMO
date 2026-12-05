@@ -6,7 +6,9 @@ A clickable prototype of a recruiting platform linking international student ath
 
 ![Athlink landing page in the live demo, with the sample-data banner at the top](docs/screenshot.png)
 
-There is no CI workflow and no licence file in this repo yet, so there are no badges.
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
+There is no CI workflow yet, so there is no build badge.
 
 > [!IMPORTANT]
 > **Data notice: everything in the app is sample data.** The athletes (names, photos, stats, highlight videos, AI scores), schools, scholarship offers, sponsors, prices and headline figures (for example "12,000+ Athletes", "500+ Partner Schools", "87 Countries") are made up for the prototype. The "AI" reports and match scores are hard-coded, not computed by a model. Brand names shown as sponsors (Nike, Red Bull, Under Armour and others) are placeholders, with no partnership implied. There is no backend: nothing you type, including the onboarding and sign-up forms, is saved or sent anywhere. A banner on every screen says the same.
@@ -165,4 +167,4 @@ The demo is hosted on **Vercel** under [Vercel's terms](https://vercel.com/legal
 
 ## Licence
 
-No licence file yet. Until one is added, the default copyright rules apply to the code in this repo. Third-party parts keep their own licences: shadcn/ui (MIT) and Unsplash photos (Unsplash License), as listed in [`src/Attributions.md`](src/Attributions.md).
+MIT for the code in this repo. See [LICENSE](LICENSE). Third-party parts keep their own licences: shadcn/ui (MIT) and Unsplash photos (Unsplash License), as listed in [`src/Attributions.md`](src/Attributions.md).
